@@ -11,6 +11,16 @@ A production-ready Next.js + Tailwind CSS + Supabase app for 5 office desks (`De
 - **Optional Admin PIN Protection**: Set `ADMIN_PIN` in production to lock **Shuffle Now** and **Roster / Photo** edits behind a signed HTTP-only session cookie.
 - **Health Check**: `GET /api/health` verifies database connectivity and timezone configuration.
 
+## Screenshots
+
+| Today's Seat Map | Individual Desk QR Pass |
+| --- | --- |
+| ![Dashboard](docs/screenshots/dashboard.png) | ![Desk Pass](docs/screenshots/desk-pass.png) |
+
+| QR Sticker Studio | Team Roster & Photos |
+| --- | --- |
+| ![QR Studio](docs/screenshots/qr-studio.png) | ![Team Roster](docs/screenshots/roster.png) |
+
 ## Quick Start (Local Demo Mode)
 
 ```bash
